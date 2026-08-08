@@ -292,8 +292,4 @@ workaround lives.
 
 Written by **Jana Kim**.
 
-Developed together with **Claude** (Anthropic) as a pair-programming partner.
-The scope was worked out before any code was written — including finding that
-scenario 2's chat did not exist and agreeing what to test instead — and the suite
-was then built stage by stage, each stage a single commit whose tests were run
-before it was made.
+Built with the help of **Claude** (Anthropic).
